@@ -1,0 +1,27 @@
+.
+├── configs/
+│   ├── base_config.yaml         # Global parameters (seed, project name)
+│   ├── dataset.yaml             # Data sources and split sizes
+│   └── model.yaml               # Model paths and hyperparams
+├── data/
+│   ├── raw/                     # Original Punjabi text (Gurmukhi or Shahmukhi)
+│   ├── processed/               # Transliterated paired sentences
+│   └── splits/                  # Train/dev/test splits (JSON/CSV)
+├── outputs/
+│   ├── logs/                    # Timestamps, run configs, metadata
+│   ├── figures/                 # PDF/PNG plots for the paper
+│   └── tables/                  # LaTeX/Markdown tables for the paper
+├── scripts/
+│   ├── 01_build_dataset.py      # Transliteration and pairing
+│   ├── 02_tokenize_analysis.py  # Fragmentation, rate, entropy
+│   ├── 03_lm_eval.py            # Perplexity scoring (XLM-R, mBERT)
+│   ├── 04_downstream_task.py    # Sentiment classification
+│   ├── 05_stats_report.py       # Significance tests, effect sizes
+│   └── 06_generate_plots.py     # Main plotting script
+├── src/
+│   ├── __init__.py
+│   ├── transliteration.py       # Core transliteration logic and mapping
+│   ├── utils.py                 # Logging, IO helpers
+│   └── stats_utils.py           # Reusable stats wrappers
+├── requirements.txt             # Dependency list
+└── README.md                    # Project overview and reproduction commands

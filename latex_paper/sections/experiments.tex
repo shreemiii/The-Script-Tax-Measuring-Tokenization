@@ -1,0 +1,16 @@
+\section{Experiments}
+We evaluate mBERT and XLM-RoBERTa on tokenization efficiency and masked language model quality. \textbf{Inference Protocol}: Latency measured on Windows 11 (AMD64 CPU) with batch size 8, reported as mean rate over evaluation pass.
+
+\begin{table}[h]
+\centering
+\input{main_results_table.tex}
+\caption{Main results. Gurmukhi achieves significantly higher throughput and lower fertility.}
+\label{tab:main_results}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig1_fragmentation_dist.png}
+\caption{Tokenization fertility distribution by script.}
+\label{fig:tokenization}
+\end{figure}

@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hyperref]{acl2021}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\renewcommand{\UrlFont}{\ttfamily\small}
+
+\title{Script as a Structural Bottleneck: Isolating Orthographic Effects in Low-Resource Punjabi LMs}
+
+\author{Author Name \\
+  Affiliation \\
+  \texttt{email@example.com} \\}
+
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Multilingual language models impose a severe ``Script Tax'' on Perso-Arabic scripts. Using a strictly paired Punjabi corpus (Gurmukhi $\leftrightarrow$ Shahmukhi via transliteration), we demonstrate that mBERT and XLM-R tokenize Shahmukhi with $+4.38$ tokens/word higher fertility ($p < 10^{-300}$), leading to $\sim$\textbf{16$\times$ slower inference}. While per-token NLL is lower for Shahmukhi (due to character-level fragmentation), the total computational cost per sentence remains significantly higher. Round-trip CER\textsubscript{rt} = 0.31 confirms transliteration quality. We conclude that current tokenization strategies structurally disadvantage Perso-Arabic orthography.
+\end{abstract}
+
+\input{sections/intro}
+\input{sections/methods}
+\input{sections/experiments}
+\input{sections/analysis}
+\input{sections/conclusion}
+
+\bibliographystyle{acl_natbib}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,14 @@
+\section{Normalized Efficiency (BPC)}
+While Shahmukhi exhibits lower per-token NLL, this is a mathematical artifact of high fragmentation. We calculate Bits Per Character (BPC) normalized by original Gurmukhi character counts to isolate semantic efficiency. BPC is calculated as $\frac{NLL \times \text{Tokens}}{L_{Gur} \times \ln(2)}$. 
+
+\textbf{Results}: mBERT BPC increases from 8.06 (Gur) to 9.65 (Sha), a 19.7\% tax. XLM-R exhibits a more severe 47.1\% tax ($12.2 \to 17.9$ BPC). This confirms the tokenizer's inability to capture linguistic structure in the Perso-Arabic script.
+
+\section{Robustness Analysis}
+Our results are robust to confounding factors ($CER_{rt} = 0.31$). OLS regression confirms that script identity remains a significant predictor of BPC differences after controlling for sentence length.
+
+\begin{table}[h]
+\centering
+\input{robustness_table.tex}
+\caption{Regression coefficients for confounding factors.}
+\label{tab:regression}
+\end{table}

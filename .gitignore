@@ -1,0 +1,31 @@
+# Data and Logs
+data/raw/
+data/processed/
+outputs/
+paper_assets/
+overleaf_bundle/
+
+# Submission Packages
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.pdf
+!figures/*.pdf
+
+# VS Code / OS
+.vscode/
+.DS_Store
+Thumbs.db
